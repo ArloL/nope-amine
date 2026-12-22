@@ -4,6 +4,8 @@
   },
   "packageManager": "yarn@4.19.0",
   "resolutions": {
+    "multimatch/minimatch": "11.0.13",
+    "parse5": "^8.1.1",
     "shell-quote": "^1.11.0"
   }
 }
